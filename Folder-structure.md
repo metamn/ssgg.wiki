@@ -3,3 +3,9 @@ We have two main folders, one for the site itself with source files in `site`, a
 The generated files can be found in `dist`. The styleguide is mounted under `dist/styleguide` for simplicity.
 
 All these parameters can be changed in the configuration section of the `gulpfile.js`.
+
+### BEM
+
+Inside the main folders we have an `asset` folder for images, scripts and stylesheets and a `components` folder for all the BEM components building up the site and the styleguide.
+
+More about the BEM structure [here](https://github.com/metamn/ssgg/wiki/BEM-filesystem).
