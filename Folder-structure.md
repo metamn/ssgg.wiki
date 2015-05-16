@@ -27,4 +27,4 @@ More about the BEM components [here](https://github.com/metamn/ssgg/wiki/BEM-fil
 
 ### Gulp
 
-In this folder we store all scripts generating the site. They are all included either in `bem.js` or `gulpfile.js`. 
+In this folder we store all modules generating the site. They are all included either in `bem.js` or `gulpfile.js`. 
