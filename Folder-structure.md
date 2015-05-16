@@ -24,3 +24,7 @@ Inside the main folders we have an `asset` folder for images, scripts and styles
 ```
 
 More about the BEM components [here](https://github.com/metamn/ssgg/wiki/BEM-filesystem).
+
+### Gulp
+
+In this folder we store all scripts generating the site. They are all included either in `bem.js` or `gulpfile.js`. 
