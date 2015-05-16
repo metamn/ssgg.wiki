@@ -4,3 +4,5 @@
 * SWIG has a very strong Gulp support.
 
 It turned out SWIG was a good choice. Everything I needed for my projects can be done with SWIG.
+
+SWIG can be replaced. You can use your language of choice and set up SSGG accordingly.
