@@ -8,4 +8,19 @@ All these parameters can be changed in the configuration section of the `gulpfil
 
 Inside the main folders we have an `asset` folder for images, scripts and stylesheets and a `components` folder for all the BEM components building up the site and the styleguide.
 
-More about the BEM structure [here](https://github.com/metamn/ssgg/wiki/BEM-filesystem).
+```
+├── site
+│   ├── assets
+│   │   ├── images
+│   │   ├── scripts
+│   │   └── styles
+│   └── components
+└── styleguide
+    ├── assets
+    │   ├── images
+    │   ├── scripts
+    │   └── styles
+    └── components
+```
+
+More about the BEM components [here](https://github.com/metamn/ssgg/wiki/BEM-filesystem).
