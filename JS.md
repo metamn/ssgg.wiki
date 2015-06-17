@@ -4,4 +4,4 @@ Gulp collects all `.js` files from `components` and creates a `site.min.js` or `
 
 ### Global JS
 
-On the other hand common, shared scripts like `jquery`, `picturefill` etc. found in `assets/scripts` are all copied into `dist/assets/scripts`.
+On the other hand common, shared, third-party scripts like `jquery`, `picturefill` etc. found in `assets/scripts` are all copied into `dist/assets/scripts`.
