@@ -25,6 +25,6 @@ Inside the main folders we have an `asset` folder for all common, site-wide used
 
 More about the BEM components [here](https://github.com/metamn/ssgg/wiki/BEM-filesystem).
 
-### [Gulp]([here](https://github.com/metamn/ssgg/wiki/Gulp)
+### [Gulp](https://github.com/metamn/ssgg/wiki/Gulp)
 
 In this folder we store all modules and tasks generating the site. 
