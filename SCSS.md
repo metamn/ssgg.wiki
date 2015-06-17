@@ -35,4 +35,4 @@ If you are using the BEM folders the `styleguide.scss` should look like:
 
 ### Order
 
-It is very important the order of importing files. First all common, later-reused components should be imported then the top level ones. 
+It is very important the order of importing files. First all common, later-reused components should be imported then the top level ones. Otherwise some mixins might not be found
