@@ -6,3 +6,11 @@ All tasks and the configuration file is extensively documented. You can learn ho
 
 * [Tasks](https://github.com/metamn/ssgg/tree/master/gulp/tasks)
 * [config.js](https://github.com/metamn/ssgg/blob/master/gulp/config.js)
+
+You'll use three main tasks for generating the site, the styleguide and the responsive images.
+
+### Site
+
+### Styleguide
+
+### Images
