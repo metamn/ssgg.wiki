@@ -1,4 +1,4 @@
-We use BEM to create the [folder structure](https://en.bem.info/method/filesystem/) and to [name files](https://en.bem.info/method/definitions/).
+We use BEM to create the [folder structure](https://en.bem.info/method/filesystem/) and to [name files](https://en.bem.info/method/definitions/). BEM naming conventions stay in sync with the class declarations used in the `HTML` and `CSS`.
 
 BEM uses `framework` to store those components which can be shared across projects. This is your own framework used to build websites.
 
