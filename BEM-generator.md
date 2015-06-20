@@ -28,7 +28,7 @@ Examples:
 
 There are two files generated: a HTML and and SCSS file. Their extension can be configured in `gulp/bem/bem-helpers.js`.
 
-Since we are using [SWIG](https://github.com/metamn/ssgg/wiki/SWIG) for templating the generator creates a `.html.swig` and an `.scss` file.
+Since we are using SWIG for templating the generator creates a `.html.swig` and an `.scss` file.
 
 Both the HTML and SCSS files have already added the correct BEM class.
 
