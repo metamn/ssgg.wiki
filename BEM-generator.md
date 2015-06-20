@@ -56,7 +56,7 @@ Both the HTML and SCSS files have already added the correct BEM class.
 // The SCSS generated for a block element.
 ```
 
-##### Modifier
+##### Block Modifier
 
 ```
 < class="block--modifier">
