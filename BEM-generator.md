@@ -42,7 +42,7 @@ Both the HTML and SCSS files have already added the correct BEM class.
 ```
 @mixin block {}
 // The SCSS generated for a block.
-
+```
 
 ##### Element
 
@@ -54,7 +54,6 @@ Both the HTML and SCSS files have already added the correct BEM class.
 ```
 @mixin block__element {}
 // The SCSS generated for a block element.
-```
 ```
 
 ##### Modifier
