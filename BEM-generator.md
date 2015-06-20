@@ -32,45 +32,54 @@ Since we are using [SWIG](https://github.com/metamn/ssgg/wiki/SWIG) for templati
 
 Both the HTML and SCSS files have already added the correct BEM class.
 
+##### Block
+
 ```
 < class="block">
+// The HTML generated for a block.
 ```
-The HTML generated for a block.
 
 ```
 @mixin block {}
-```
-The SCSS generated for a block.
+// The SCSS generated for a block.
 
-```
-< class="block--modifier">
-```
-The HTML generated for a block modifier.
 
-```
-@mixin block--modifier {}
-```
-The SCSS generated for a block modifier.
+##### Element
 
 ```
 < class="block__element">
+// The HTML generated for a block element.
 ```
-The HTML generated for a block element.
 
 ```
 @mixin block__element {}
+// The SCSS generated for a block element.
 ```
-The SCSS generated for a block element.
+```
+
+##### Modifier
+
+```
+< class="block--modifier">
+// The HTML generated for a block modifier.
+```
+
+```
+@mixin block--modifier {}
+// The SCSS generated for a block modifier.
+```
+
+##### Element Modifier
 
 ```
 < class="block__element--modifier">
+// The HTML generated for a block element modifier.
 ```
-The HTML generated for a block element modifier.
 
 ```
 @mixin block__element--modifier {}
+// The SCSS generated for a block element modifier.
 ```
-The SCSS generated for a block element modifier.
 
 And finally all the files and folders generated for this example:
 
